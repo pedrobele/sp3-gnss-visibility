@@ -1,4 +1,4 @@
-# SP3 Satellite Skyplot and Azimuth/Elevation Processing
+# SP3 Satellite Azimuth/Elevation and Skyplot Processing
 
 This MATLAB project reads satellite orbit positions from an SP3 file, computes azimuth and elevation angles for a ground station, and plots the selected satellites in a constellation-colored skyplot.
 
@@ -32,7 +32,8 @@ Tazel = compute_az_el(receiver_xyz, sp3_data, ...
     'constellations', 'GE');
 ```
 
-In this example, `GE` keeps only GPS (`G`) and Galileo (`E`) satellites in the final output table.
+The first example, `GE` keeps only GPS (`G`) and Galileo (`E`) satellites in the final output table.
+The second example, `GERC` keeps GPS (`G`), Galileo (`E`), GLONASS (`R`), and Beidou (`C`) satellites in the final output table.
 
 ## Example Skyplots
 
